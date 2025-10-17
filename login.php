@@ -28,4 +28,5 @@ if($username === $username_valid && $password === $password_valid){
     var_dump($_SESSION['login']);
 } else {
     echo "Username atau Password salah.";
+    echo '<br>';
 }
